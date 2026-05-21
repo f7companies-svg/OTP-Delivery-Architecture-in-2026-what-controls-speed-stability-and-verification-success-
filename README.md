@@ -1,0 +1,1 @@
+# OTP-Delivery-Architecture-in-2026-what-controls-speed-stability-and-verification-success-
